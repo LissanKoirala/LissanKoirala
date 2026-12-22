@@ -1,36 +1,51 @@
+<a href="https://lissan.dev"><img src="assets/reel.webp" alt="Lissan Koirala. Where a model meets the real thing. A field of dots forms the name, then sharpens into six projects in turn: Delete the Future, Arcy, Quantum Portfolio Optimisation, TerrainNav, Everyone's a Billionaire and Spot Reads a Gauge." width="100%"></a>
 
-## Recent Projects 👨‍💻
+I'm doing an MSc in Physics with Quantum Dynamics at Imperial College London, after a first-class Physics degree at King's. I build software that deals with real things.
 
-### [Trading Algorithm](https://algo.lissan.dev/positions-dashboard)&nbsp;&nbsp;&nbsp;<sub>Under development, (algo.lissan.dev)</sub>
-![algo](https://github.com/LissanKoirala/LissanKoirala/assets/58141138/035dd438-7860-43de-bc73-c92dd1900f0e)
+<br>
 
+**[Delete the Future](https://lissan.dev/algo/)**<br>Trading system. A backtest looks great until the future data is removed. No edge found. [Paper](https://lissan.dev/algo/paper.html)
 
+**[Arcy](https://lissan.dev/work/arcy.html)**<br>A bot that does web chores in your own signed-in Chrome. 1st place overall and Boat.dev track winner, Arctic Express hackathon, team of four.
 
+**[Quantum Portfolio Optimisation](https://lissan.dev/work/thesis.html)**<br>BSc thesis. A quantum algorithm (QAOA) picks a portfolio. Scoring by its best answers (CVaR) did not clearly beat the plain average.
 
-### [Robot Vision](https://github.com/LissanKoirala/Robot-Vision)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[God's Eye](https://github.com/LissanKoirala/Gods-Eye)&nbsp;&nbsp;&nbsp;<sub>Camera Surveillance</sub>
+**[TerrainNav](https://lissan.dev/work/terrain.html)**<br>A simulated drone finds itself on a map without GPS. 2nd place, Frontline London hackathon. [Code](https://github.com/LissanKoirala/frontline-london)
 
-<img src="https://user-images.githubusercontent.com/58141138/170552999-43cef768-daed-409f-b6eb-d9cc1a2fb5a2.gif" alt="drawing" height="330"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/LissanKoirala/Gods-Eye/blob/main/godseye-demo.gif?raw=true" alt="drawing" height="330"/>
+**[Everyone's a Billionaire](https://lissan.dev/work/swisshacks.html)**<br>Shows private bankers which news matters to which client. 1st place, SIX challenge, SwissHacks 2026, team of five. [Code](https://github.com/LissanKoirala/SwissHacks-Six)
 
+**[Spot Reads a Gauge](https://lissan.dev/work/spot.html)**<br>A robot dog reads a temperature dial and raises an alert. IBM internship, 2025.
 
-### [Chatbot](https://lissankoirala.ml/chatbot)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[FileShare](https://fileshare.lissankoirala.ml)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Stock Analyzer/Trader](https://github.com/LissanKoirala/Stock-Analyser-Trader)&nbsp;&nbsp;&nbsp;<sub><sup>Last trade [PLTR]: 🔻Short @ $166.53</sup></sub>
+**[The Hidden Peak](https://lissan.dev/work/quantum.html)**<br>Finds the answer a quantum circuit hides. Junction Quantum Hack 2026, team of four. [Code](https://github.com/LissanKoirala/quantum-junction)
 
+**[Open London Quantum Computing](https://open.quantumcomputing.london/)**<br>Free talks and workshops I organise across King's, Imperial and UCL. [Notebooks](https://github.com/LissanKoirala/qiskit-fall-fest-london)
 
-<img src="https://user-images.githubusercontent.com/58141138/171152324-d72c1b2b-e604-4045-b131-52c528386fd3.gif" alt="drawing" height="380"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/58141138/171152348-bc98d377-f97d-4009-b4a2-4e56deb86f26.gif" alt="drawing" height="380"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/58141138/171060731-0106af86-9f7c-41a2-8d40-e643bbfb9a8e.gif" alt="drawing" height="380"/>
+<br>
 
+<details>
+<summary>Earlier and smaller</summary>
+<br>
 
+**[Vara](https://lissan.dev/work/vara.html)**<br>Money coach. Junction 2026, team of three.
 
-### [Remote-Access Trojan](https://lissankoirala.ml/projects/remote-access)&nbsp;&nbsp;&nbsp;<sup><sub>Recently combined with [MSDT 0-Day CVE-2022-30190](https://github.com/LissanKoirala/msdt-follina) to deploy the trojan</sub></sub>
-<img src="https://github.com/LissanKoirala/LissanKoirala/blob/main/trojan-globe.gif" alt="drawing" with="100"/>
+**[WorldEval](https://devpost.com/software/worldeval)**<br>An arena for testing AI agents. 2nd place, OpenAI Build Week, with a team.
 
+**[Prophit](https://devpost.com/software/prophit-mtk0vg)**<br>A spending-forecast app. Fintech-track winner, HackEurope 2026, with a team.
 
-### [Solar System Simulation](https://github.com/LissanKoirala/Solar-System-Simulation)&nbsp;&nbsp;&nbsp;<sub>PDF: [halley-simulation](https://github.com/LissanKoirala/Solar-System-Simulation/blob/main/Paper.pdf), [kepler-paper](https://github.com/LissanKoirala/Solar-System-Simulation/blob/main/Kepler-Paper.pdf)</sub>
-![demo](https://github.com/LissanKoirala/LissanKoirala/assets/58141138/a83cd423-81e2-4959-b126-9a0d14e3f98f)
+**[Solar System Simulation](https://lissan.dev/work/halley.html)**<br>Planets and Halley's comet under gravity, 2022. [Code](https://github.com/LissanKoirala/Solar-System-Simulation)
 
+**[Robot Vision](https://lissan.dev/work/robot-head.html)**<br>A robot head that looks for faces, 2022, team of two. [Code](https://github.com/LissanKoirala/Robot-Vision)
 
+**[God's Eye](https://github.com/LissanKoirala/Gods-Eye)**<br>Camera surveillance, 2021.
 
+**[Chatbot](https://github.com/LissanKoirala/Chatbot-Artifical-Intellenge)**<br>Flask web chat, 2020.
 
-## Languages and Tools:
+**[FileShare](https://github.com/LissanKoirala/Cloud-File-Sharing-Django)**<br>Django file sharing, 2020.
 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+**[Remote-Access](https://github.com/LissanKoirala/Remote-Access)** and **[msdt-follina](https://github.com/LissanKoirala/msdt-follina)**<br>2022. Made to learn how such attacks work. msdt-follina is a fork of John Hammond's proof of concept.
 
+</details>
 
+<br>
+
+[lissan.dev](https://lissan.dev) · [contact@lissan.dev](mailto:contact@lissan.dev)
