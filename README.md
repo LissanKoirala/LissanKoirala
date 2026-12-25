@@ -2,7 +2,7 @@
 ## Recent Projects 👨‍💻
 
 ### [Trading Algorithm](https://algo.lissan.dev/positions-dashboard)&nbsp;&nbsp;&nbsp;<sub>Under development, (algo.lissan.dev)</sub>
-![algo](https://github.com/LissanKoirala/LissanKoirala/assets/58141138/035dd438-7860-43de-bc73-c92dd1900f0e)
+![An automated trading research system: dashboards, walk-forward tests, risk and AI agents](https://github.com/LissanKoirala/LissanKoirala/blob/main/trading.gif?raw=true)
 
 
 
